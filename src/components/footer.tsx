@@ -128,23 +128,9 @@ export default function Footer() {
               </p>
 
               {/* Right Side */}
-              <p className="flex items-center gap-2">
-                Designed & Developed by{' '}
-                <a
-                  href="https://craftyaam.com"
-                  target="_blank"
-                  rel="noopener"
-                  className="transition hover:opacity-80"
-                >
-                  <Image
-                    src="/Logo-CraftyAam.svg"
-                    alt="CraftyAam"
-                    width={100}
-                    height={24}
-                    className="h-6 w-auto select-none"
-                    draggable="false"
-                  />
-                </a>
+              <p className="flex items-center gap-1">
+                Designed & Developed by
+                <span className="font-semibold">Mir Mubashshir</span>
               </p>
             </div>
           </div>
