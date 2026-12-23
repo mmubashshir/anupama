@@ -12,6 +12,7 @@ import GlobalErrorHandler from '~/components/global-error-handler';
 import GoogleAnalyticsScript from '~/components/google-analytics-script';
 import Header from '~/components/header';
 import MicrosoftClarity from '~/components/microsoft-clarity';
+import UmamiAnalytics from '~/components/umami-analytics';
 
 const balooTamma = Baloo_Tamma_2({
   variable: '--font-primary',
@@ -92,6 +93,7 @@ export default function RootLayout({
       </body>
       <GoogleAnalyticsScript />
       <MicrosoftClarity />
+      <UmamiAnalytics />
     </html>
   );
 }
